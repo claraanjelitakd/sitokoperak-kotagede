@@ -277,8 +277,8 @@ Sales are attributed to a business through the product's artisan and the `usaha_
 ### Setup
 
 ```bash
-git clone https://github.com/claraanjelitakd/Project-SiTokoPerak-Kota-Gedhe.git
-cd Project-SiTokoPerak-Kota-Gedhe
+git clone https://github.com/claraanjelitakd/sitokoperak-kotagede.git
+cd sitokoperak-kotagede
 
 composer install
 cp .env.example .env          # Windows: copy .env.example .env
